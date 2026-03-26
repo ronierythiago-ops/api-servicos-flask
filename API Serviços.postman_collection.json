@@ -1,0 +1,159 @@
+{
+  "info": {
+    "_postman_id": "667a475d-4fe5-4a2c-b6a2-f1d10faa02e6",
+    "name": "API Serviços",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53518627",
+    "_collection_link": "https://go.postman.co/collection/53518627-667a475d-4fe5-4a2c-b6a2-f1d10faa02e6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET Servicos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/servicos",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "servicos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST Servico",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"cliente\": \"João\",\r\n  \"data\": \"2026-03-25\",\r\n  \"descricao\": \"Formatação\",\r\n  \"valor\": 150\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/servicos",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "servicos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET DADOS",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"cliente\": \"João\",\r\n  \"data\": \"2026-03-25\",\r\n  \"descricao\": \"Formatação\",\r\n  \"valor\": 150\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/servicos",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "servicos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT Servico",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"cliente\": \"João Silva\",\r\n  \"data\": \"2026-03-25\",\r\n  \"descricao\": \"Formatação completa\",\r\n  \"valor\": 180\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/servicos/1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "servicos",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE Servico",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"cliente\": \"João Silva\",\r\n  \"data\": \"2026-03-25\",\r\n  \"descricao\": \"Formatação completa\",\r\n  \"valor\": 180\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/servicos/1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "servicos",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
